@@ -1,7 +1,7 @@
 """Transliterate between Unicode and smaller coded character sets
 """
 #   © 2012 spirit <hiddenspirit@gmail.com>
-#   https://bitbucket.org/spirit/translit/
+#   https://github.com/hiddenspirit/translit/
 #
 #   This program is free software: you can redistribute it and/or modify it
 #   under the terms of the GNU Lesser General Public License as published

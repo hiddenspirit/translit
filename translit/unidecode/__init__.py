@@ -1,7 +1,7 @@
 """Lossy conversion from Unicode to ASCII
 """
 #   © 2012 spirit <hiddenspirit@gmail.com>
-#   https://bitbucket.org/spirit/translit/
+#   https://github.com/hiddenspirit/translit/
 #
 #   Unidecode Python package:
 #   Copyright 2011, Tomaž Šolc <tomaz.solc@tablix.org>
