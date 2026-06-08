@@ -10,7 +10,7 @@ AUTOFIX_WHITELIST = defaultdict(set, {
     "fr": {"ça"},
 })
 
-AUTOFIX_WORD_RE = re.compile("[\w'’]+")
+AUTOFIX_WORD_RE = re.compile(r"[\w'’]+")
 
 
 class Dict(Dict):
