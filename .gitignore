@@ -1,0 +1,21 @@
+# dotfiles
+.*
+
+# packaging / build artifacts
+build/
+dist/
+MANIFEST
+*.cmd
+*.egg-info/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*$py.class
+
+# compiled extension artifacts
+_unidecode.c
+_unidecode.pyd
+_unidecode.*.so
+*iconv*.dll
